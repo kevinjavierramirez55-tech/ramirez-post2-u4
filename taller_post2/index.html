@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Registro de Usuario</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<h1>Registro de Usuario</h1>
+
+<form id="form-registro">
+
+<label>Nombre</label>
+<input id="nombre" type="text" required>
+<span id="error-nombre"></span>
+
+<br><br>
+
+<label>Email</label>
+<input id="email" type="email" required>
+<span id="error-email"></span>
+
+<br><br>
+
+<label>Contraseña</label>
+<input id="password" type="password" required>
+<span id="error-password"></span>
+
+<br><br>
+
+<label>Confirmar contraseña</label>
+<input id="confirmar" type="password" required>
+<span id="error-confirmar"></span>
+
+<br><br>
+
+<button type="submit">Registrarse</button>
+
+<div id="mensaje-exito" style="display:none;">
+Registro exitoso
+</div>
+
+</form>
+
+<script src="validacion.js"></script>
+
+</body>
+</html>
